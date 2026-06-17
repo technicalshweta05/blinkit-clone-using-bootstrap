@@ -1,0 +1,64 @@
+
+.input-group-text,
+.form-control{
+    height:60px;
+}
+
+.input-group-text{
+    border-radius:12px 0 0 12px;
+}
+
+.form-control{
+    border-radius:0 12px 12px 0;
+}
+
+.btn-success{
+    background:#0c831f;
+    border-color:#0c831f;
+}
+.hero-main-banner{
+    height:300px;
+    object-fit:contain;
+}
+
+.hero-small-banner{
+    width:335px;
+    height:195px;
+    object-fit:cover;
+}
+.category-img{
+    height:180px;
+    object-fit:cover;
+}
+.product-img{
+    height:180px;
+    object-fit:contain;
+}
+
+.card-title{
+    min-height:48px;
+    font-size:1rem;
+}
+.social-icon{
+    width:48px;
+    height:48px;
+    background:#1f2937;
+    color:#fff;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    font-size:1.3rem;
+}
+
+.app-badge{
+    max-width:120px;
+}
+
+
+
+
+
+
+
